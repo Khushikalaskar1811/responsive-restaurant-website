@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyRestaurant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">🍴 MyRestaurant</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li class="dropdown">
+          <a href="#">Menu ▾</a>
+          <ul class="dropdown-content">
+            <li><a href="#starters">Starters</a></li>
+            <li><a href="#maincourse">Main Course</a></li>
+            <li><a href="#desserts">Desserts</a></li>
+          </ul>
+        </li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="hero">
+    <h1>Welcome to MyRestaurant</h1>
+    <p>Serving love with every bite 🍕🍔🍝</p>
+    <a href="#about" class="btn">Learn More</a>
+  </section>
+
+  <!-- Starters -->
+  <section id="starters" class="menu-section">
+    <h2>Starters</h2>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <img src="./images/spring roll.png" alt="Spring Rolls">
+        <h3>Spring Rolls</h3>
+        <p>Price: ₹150</p>
+        <a href="#" class="order-btn">Click Here for Order</a>
+      </div>
+      <div class="menu-card">
+        <img src="./images/tomato soup.png" alt="Soup">
+        <h3>Tomato Soup</h3>
+        <p>Price: ₹120</p>
+        <a href="#" class="order-btn">Click Here for Order</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Course -->
+  <section id="maincourse" class="menu-section">
+    <h2>Main Course</h2>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <img src="./images/cheese pizza.png" alt="Pizza">
+        <h3>Cheese Pizza</h3>
+        <p>Price: ₹350</p>
+        <a href="#" class="order-btn">Click Here for Order</a>
+      </div>
+      <div class="menu-card">
+        <img src="./images/white sauce pasta.png" alt="Pasta">
+        <h3>White Sauce Pasta</h3>
+        <p>Price: ₹300</p>
+        <a href="#" class="order-btn">Click Here for Order</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Desserts -->
+  <section id="desserts" class="menu-section">
+    <h2>Desserts</h2>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <img src="./images/vanilla ice cream.png" alt="Ice Cream">
+        <h3>Vanilla Ice Cream</h3>
+        <p>Price: ₹180</p>
+        <a href="#" class="order-btn">Click Here for Order</a>
+      </div>
+      <div class="menu-card">
+        <img src="./images/chocolate cake.png" alt="Chocolate Cake">
+        <h3>Chocolate Cake</h3>
+        <p>Price: ₹250</p>
+        <a href="#" class="order-btn">Click Here for Order</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Page -->
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+      Welcome to <b>MyRestaurant</b>, your number one destination for mouth-watering dishes and an unforgettable dining experience.
+      We started our journey in 2010 with a vision to bring flavors from around the world to your plate.
+      Our chefs specialize in creating fresh, authentic, and healthy recipes made with love and passion.
+    </p>
+    <p>
+      At MyRestaurant, we believe food is not just about taste, but about an experience. 
+      That’s why we maintain a cozy ambiance, warm hospitality, and top-quality ingredients to make every visit special.
+    </p>
+    <a href="#contact" class="btn">Visit Us</a>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div>
+        <h3>MyRestaurant</h3>
+        <p>Serving happiness since 2010 🍽</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#starters">Menu</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Info</h4>
+        <p>Email: Khushi@myrestaurant.com</p>
+        <p>Phone: +91 9876543210</p>
+        <p>Address: Nagpur, India</p>
+      </div>
+    </div>
+    <p class="copyright">© 2025 MyRestaurant. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
